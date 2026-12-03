@@ -1,10 +1,20 @@
-# Kelvin Biro (@sadmind35)
+# KELVINBIRO (Kelvin Biro) & Chills Art (@sadmind35)
 
-Official hub and discography website for Kelvin Biro artist, music, visual edits, and classical art history.
+Official website, discography hub, and Electronic Press Kit (EPK) for **Kelvin Biro**—independent Afrobeats/Afro-fusion artist and visual storyteller behind **Chills Art (@sadmind35)** in Owerri, Nigeria.
 
-* **Live Site:** ​[https://kelvinbiro-ship-it.github.io/kelvinbiro/](https://kelvinbiro-ship-it.github.io/kelvinbiro/)
-* **Music & Edits:** @sadmind35
+* **Live Website:** https://kelvinbiro.github.io/KELVINBIRO-/
+* **EPK Page:** https://kelvinbiro.github.io/KELVINBIRO-/epk.html
+* **SoundCloud:** https://on.soundcloud.com/lgTZ41hxLYABxSRrQz
+* **Audiomack:** https://audiomack.com/kelvinbiro
+* **All Links:** https://linktr.ee/bifygg
+
+## Highlights
+* **11M+** cumulative video views across social platforms
+* **UK / US** radio airplay (Amazing Radio & Jango Radio) and **21+** playlist placements
+* Featured releases include **FINE GIRL**, **Toxic**, **Your Story**, **Demon Girl**, and **Love Isn't Real**
 
 ## Tech Stack
 * HTML5
 * CSS3
+* JSON-LD Schema Markup
+
