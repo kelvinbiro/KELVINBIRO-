@@ -45,18 +45,16 @@
       text-decoration: none;
     }
 
-    /* Navigation */
+    /* Compact Navigation */
     nav {
-      position: fixed;
+      position: sticky;
       top: 0;
-      left: 0;
-      width: 100%;
       z-index: 50;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 1.1rem 5%;
-      background: rgba(0, 0, 0, 0.9);
+      padding: 0.85rem 5%;
+      background: rgba(0, 0, 0, 0.92);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
@@ -64,15 +62,16 @@
 
     .nav-brand {
       font-weight: 900;
-      font-size: 0.95rem;
-      letter-spacing: 3px;
+      font-size: 0.9rem;
+      letter-spacing: 2.5px;
       text-transform: uppercase;
+      white-space: nowrap;
     }
 
     .nav-menu {
       display: flex;
-      gap: 1.5rem;
-      font-size: 0.82rem;
+      gap: 1rem;
+      font-size: 0.74rem;
       letter-spacing: 1px;
       text-transform: uppercase;
       color: var(--muted);
@@ -82,54 +81,54 @@
       color: var(--text);
     }
 
-    /* Hero Split */
+    /* Compact Split Hero */
     .hero {
-      min-height: 92vh;
-      padding: 7rem 5% 4rem;
+      padding: 2.25rem 5% 2rem;
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 3rem;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 2rem;
       align-items: center;
-      max-width: 1200px;
+      max-width: 1120px;
       margin: 0 auto;
     }
 
     .hero-eyebrow {
-      font-size: 0.78rem;
-      letter-spacing: 2.5px;
+      font-size: 0.7rem;
+      letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 1rem;
+      margin-bottom: 0.6rem;
     }
 
     .hero h1 {
-      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-size: clamp(2rem, 6.5vw, 4.25rem);
       font-weight: 900;
-      letter-spacing: -2px;
-      line-height: 0.95;
+      letter-spacing: -1.5px;
+      line-height: 1;
       text-transform: uppercase;
-      margin-bottom: 1.25rem;
+      margin-bottom: 0.85rem;
+      white-space: nowrap;
     }
 
     .hero-sub {
-      font-size: 1.05rem;
+      font-size: 0.95rem;
       color: #bdbdbd;
       max-width: 460px;
-      margin-bottom: 2rem;
+      margin-bottom: 1.25rem;
     }
 
     .btn-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.85rem;
+      gap: 0.65rem;
     }
 
     .btn {
       display: inline-block;
-      padding: 0.85rem 1.75rem;
-      font-size: 0.82rem;
+      padding: 0.68rem 1.2rem;
+      font-size: 0.74rem;
       font-weight: 700;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.3px;
       text-transform: uppercase;
       border: 1px solid var(--text);
       transition: all 0.2s ease;
@@ -155,14 +154,14 @@
       border-color: var(--text);
     }
 
-    /* Artist Portrait Frame */
+    /* Compact Portrait Frame */
     .hero-media {
-      position: relative;
       width: 100%;
-      aspect-ratio: 4 / 5;
-      max-height: 560px;
+      max-width: 320px;
+      justify-self: end;
+      aspect-ratio: 1 / 1;
       overflow: hidden;
-      border: 1px solid var(--text);
+      border: 1px solid var(--border);
       background: var(--surface);
     }
 
@@ -171,11 +170,6 @@
       height: 100%;
       object-fit: cover;
       filter: grayscale(100%) contrast(1.12);
-      transition: transform 0.6s ease;
-    }
-
-    .hero-media:hover img {
-      transform: scale(1.03);
     }
 
     /* Upcoming Single Banner */
@@ -183,63 +177,60 @@
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
       background: var(--surface);
-      padding: 2.25rem 5%;
+      padding: 1.35rem 5%;
     }
 
     .announcement-inner {
-      max-width: 1200px;
+      max-width: 1120px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 1.5rem;
+      gap: 1rem;
     }
 
     .announcement-label {
-      font-size: 0.72rem;
-      letter-spacing: 2px;
+      font-size: 0.68rem;
+      letter-spacing: 1.8px;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 0.25rem;
     }
 
     .announcement h2 {
-      font-size: clamp(1.6rem, 3.5vw, 2.25rem);
+      font-size: clamp(1.25rem, 3vw, 1.75rem);
       font-weight: 800;
-      letter-spacing: -0.5px;
     }
 
     /* Stats Bar */
     .stats {
-      max-width: 1200px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 4rem 5%;
+      padding: 2.25rem 5%;
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 1.5rem;
+      gap: 1rem;
       border-bottom: 1px solid var(--border);
     }
 
     .stat-num {
-      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      font-size: clamp(1.4rem, 2.8vw, 2rem);
       font-weight: 800;
-      letter-spacing: -1px;
-      margin-bottom: 0.2rem;
+      letter-spacing: -0.5px;
     }
 
     .stat-desc {
-      font-size: 0.8rem;
+      font-size: 0.72rem;
       text-transform: uppercase;
-      letter-spacing: 1px;
+      letter-spacing: 0.9px;
       color: var(--muted);
     }
 
     /* Generic Section */
     .section {
-      max-width: 1200px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 4.5rem 5%;
+      padding: 3rem 5%;
       border-bottom: 1px solid var(--border);
     }
 
@@ -248,21 +239,20 @@
       justify-content: space-between;
       align-items: flex-end;
       flex-wrap: wrap;
-      gap: 1rem;
-      margin-bottom: 2.5rem;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
     }
 
     .section-head h2 {
-      font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+      font-size: clamp(1.4rem, 3vw, 2rem);
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: -0.5px;
     }
 
     .section-head span {
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       text-transform: uppercase;
-      letter-spacing: 2px;
+      letter-spacing: 1.8px;
       color: var(--muted);
     }
 
@@ -273,43 +263,34 @@
 
     .track-row {
       display: grid;
-      grid-template-columns: 50px 1.6fr 1.2fr auto;
+      grid-template-columns: 42px 1.6fr 1.2fr auto;
       align-items: center;
-      gap: 1rem;
-      padding: 1.25rem 0.5rem;
+      gap: 0.85rem;
+      padding: 0.95rem 0.4rem;
       border-bottom: 1px solid var(--border);
-      transition: background 0.2s ease, padding-left 0.2s ease;
-    }
-
-    .track-row:hover {
-      background: var(--surface);
-      padding-left: 1rem;
     }
 
     .track-num {
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       color: var(--muted);
-      font-variant-numeric: tabular-nums;
     }
 
     .track-title {
-      font-size: 1.15rem;
+      font-size: 1rem;
       font-weight: 700;
     }
 
     .track-meta {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       color: var(--muted);
     }
 
     .track-link {
-      font-size: 0.75rem;
+      font-size: 0.7rem;
       text-transform: uppercase;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.2px;
       border: 1px solid var(--border);
-      padding: 0.45rem 0.9rem;
-      color: var(--text);
-      transition: all 0.2s ease;
+      padding: 0.38rem 0.75rem;
     }
 
     .track-link:hover {
@@ -318,71 +299,79 @@
       border-color: var(--text);
     }
 
-    /* Chills Art Monochrome Split */
+    /* Chills Art Split */
     .art-section {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3rem;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2rem;
       align-items: center;
     }
 
     .art-tag {
-      font-size: 0.75rem;
-      letter-spacing: 2.5px;
+      font-size: 0.7rem;
+      letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.5rem;
     }
 
     .art-section h2 {
-      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-size: clamp(1.5rem, 3.2vw, 2.1rem);
       font-weight: 800;
-      margin-bottom: 1rem;
+      margin-bottom: 0.75rem;
     }
 
     .art-section p {
       color: #bdbdbd;
-      margin-bottom: 1.75rem;
-      max-width: 500px;
+      font-size: 0.94rem;
+      margin-bottom: 1.25rem;
     }
 
     .art-box {
-      border: 1px solid var(--text);
+      border: 1px solid var(--border);
       background: var(--surface);
-      padding: 2.5rem;
+      padding: 1.5rem;
     }
 
     .art-stat {
-      font-size: 2.4rem;
+      font-size: 1.85rem;
       font-weight: 800;
-      color: var(--text);
-      margin-bottom: 0.2rem;
     }
 
     /* Contact Form */
     .contact-grid {
       display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      gap: 3rem;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 2rem;
     }
 
     .contact-info p {
       color: var(--muted);
-      margin-bottom: 1.5rem;
-      max-width: 380px;
+      font-size: 0.92rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-whatsapp {
+      display: inline-block;
+      margin-bottom: 1.15rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid var(--text);
+      padding-bottom: 0.15rem;
     }
 
     .form-group {
-      margin-bottom: 1.15rem;
+      margin-bottom: 0.9rem;
     }
 
     .form-group label {
       display: block;
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       text-transform: uppercase;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.4px;
       color: var(--muted);
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.35rem;
     }
 
     .form-group input,
@@ -390,12 +379,11 @@
       width: 100%;
       background: transparent;
       border: 1px solid var(--border);
-      padding: 0.9rem;
+      padding: 0.75rem;
       color: var(--text);
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       outline: none;
-      transition: border-color 0.2s ease;
     }
 
     .form-group input:focus,
@@ -405,51 +393,47 @@
 
     /* Footer */
     footer {
-      max-width: 1200px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 2.5rem 5%;
+      padding: 2rem 5%;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 1rem;
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       color: var(--muted);
-      letter-spacing: 0.5px;
     }
 
     .footer-links {
       display: flex;
-      gap: 1.25rem;
+      gap: 1rem;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
 
-    .footer-links a:hover {
-      color: var(--text);
-    }
-
-    @media (max-width: 820px) {
+    @media (max-width: 780px) {
       .hero,
       .art-section,
       .contact-grid {
         grid-template-columns: 1fr;
+        gap: 1.25rem;
       }
       .hero {
-        padding-top: 6rem;
+        padding-top: 1.5rem;
+      }
+      .hero-media {
+        max-width: 160px;
+        justify-self: start;
       }
       .stats {
         grid-template-columns: repeat(2, 1fr);
       }
       .track-row {
-        grid-template-columns: 36px 1fr auto;
+        grid-template-columns: 32px 1fr auto;
       }
       .track-meta {
         display: none;
-      }
-      .nav-menu {
-        gap: 0.85rem;
-        font-size: 0.72rem;
       }
     }
   </style>
@@ -469,19 +453,20 @@
   <header class="hero">
     <div>
       <div class="hero-eyebrow">Afrobeats &middot; R&amp;B &middot; Melodic Emo-Rap</div>
-      <h1>Kelvin<br>Biro</h1>
+      <h1>Kelvin Biro</h1>
       <p class="hero-sub">
         Independent recording artist, songwriter, and visual storyteller (<strong>@sadmind35</strong>). Raw emotion recorded straight from the phone, heard on UK &amp; US radio.
       </p>
       <div class="btn-row">
         <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="btn btn-solid">Listen Now</a>
+        <a href="https://wa.me/2347042520710" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">WhatsApp</a>
         <a href="epk.html" class="btn btn-ghost">Press Kit (EPK)</a>
       </div>
     </div>
 
     <div class="hero-media">
-      <!-- Replace YOUR_IMAGE_URL.jpg with your actual photo filename or URL -->
-      <img src="YOUR_IMAGE_URL.jpg" alt="Kelvin Biro portrait">
+      <!-- Replace YOUR_IMAGE_URL.jpg with an actual image file in your repo; hides automatically if missing -->
+      <img src="YOUR_IMAGE_URL.jpg" alt="Kelvin Biro portrait" onerror="this.parentElement.style.display='none';">
     </div>
   </header>
 
@@ -594,50 +579,6 @@
 
       <div class="art-box">
         <div class="art-stat">8M+</div>
-        <div class="stat-desc" style="margin-bottom: 1.5rem;">Views on a Single TikTok Video</div>
-        <div class="art-stat">35K/mo</div>
-        <div class="stat-desc">Monthly Viewers on Pinterest</div>
-      </div>
-    </div>
-  </section>
+        <div class="
 
-  <section id="booking" class="section" style="border-bottom: none;">
-    <div class="contact-grid">
-      <div class="contact-info">
-        <div class="hero-eyebrow">Inquiries</div>
-        <h2 style="font-size: 2rem; font-weight: 800; text-transform: uppercase; margin-bottom: 1rem;">Booking &amp; Press</h2>
-        <p>For features, radio pitching, interviews, or management inquiries, send a message directly below or access the Electronic Press Kit.</p>
-        <a href="epk.html" class="btn btn-ghost">View EPK</a>
-      </div>
-
-      <form action="https://formspree.io/f/mbdyjldy" method="POST">
-        <div class="form-group">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" placeholder="Your name or outlet" required>
-        </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="you@example.com" required>
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="4" placeholder="Booking, press, or collaboration details..." required></textarea>
-        </div>
-        <button type="submit" class="btn btn-solid" style="width: 100%; cursor: pointer;">Send Message</button>
-      </form>
-    </div>
-  </section>
-
-  <footer>
-    <div>&copy; 2026 Kelvin Biro (KELVINBIRO)</div>
-    <div class="footer-links">
-      <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer">Linktree</a>
-      <a href="https://audiomack.com/kelvinbiro" target="_blank" rel="noopener noreferrer">Audiomack</a>
-      <a href="https://tiktok.com/@sadmind35" target="_blank" rel="noopener noreferrer">TikTok</a>
-      <a href="epk.html">EPK</a>
-    </div>
-  </footer>
-
-</body>
-</html>
 
