@@ -1,116 +1,219 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KELVINBIRO - Electronic Press Kit</title>
-<style>
-:root {
---primary-color: #000000;
---accent-color: #ff3366;
---text-color: #333333;
---bg-color: #f9f9f9;
---light-text: #ffffff;
-}
-body {
-font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-margin: 0;
-padding: 0;
-background-color: var(--bg-color);
-color: var(--text-color);
-line-height: 1.6;
-}
-header {
-background-color: var(--primary-color);
-color: var(--light-text);
-text-align: center;
-padding: 4rem 1rem;
-}
-header h1 {
-margin: 0;
-font-size: 3rem;
-letter-spacing: 2px;
-}
-header p {
-font-size: 1.2rem;
-opacity: 0.8;
-margin-top: 0.5rem;
-}
-.container {
-max-width: 800px;
-margin: 2rem auto;
-padding: 0 1rem;
-}
-section {
-background: var(--light-text);
-padding: 2rem;
-margin-bottom: 2rem;
-border-radius: 8px;
-box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-}
-h2 {
-color: var(--primary-color);
-border-bottom: 2px solid var(--accent-color);
-padding-bottom: 0.5rem;
-}
-.btn-container {
-text-align: center;
-margin: 3rem 0;
-}
-.btn {
-display: inline-block;
-background-color: var(--accent-color);
-color: var(--light-text);
-padding: 1rem 2rem;
-font-size: 1.2rem;
-text-decoration: none;
-border-radius: 5px;
-font-weight: bold;
-transition: background 0.3s ease;
-}
-.btn:hover {
-background-color: #e6004c;
-}
-footer {
-text-align: center;
-padding: 2rem;
-font-size: 0.9s;
-color: #777;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KELVINBIRO - Electronic Press Kit</title>
+  <style>
+    :root {
+      --primary-color: #000000;
+      --accent-color: #ff3366;
+      --text-color: #333333;
+      --bg-color: #f9f9f9;
+      --light-text: #ffffff;
+    }
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+    header {
+      background-color: var(--primary-color);
+      color: var(--light-text);
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.8;
+      margin-top: 0.5rem;
+    }
+    .container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      background: var(--light-text);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      color: var(--primary-color);
+      border-bottom: 2px solid var(--accent-color);
+      padding-bottom: 0.5rem;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .stat-card {
+      border: 1px solid #dddddd;
+      padding: 1rem;
+      border-radius: 6px;
+      background-color: var(--bg-color);
+    }
+    .stat-card h3 {
+      margin: 0 0 0.25rem;
+      font-size: 1.4rem;
+      color: var(--primary-color);
+    }
+    .stat-card p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+    .discography-list {
+      padding-left: 1.25rem;
+      margin: 1rem 0 0;
+    }
+    .discography-list li {
+      margin-bottom: 1rem;
+    }
+    .epk-links a {
+      color: var(--accent-color);
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .epk-links a:hover {
+      text-decoration: underline;
+    }
+    .btn-container {
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .btn {
+      display: inline-block;
+      background-color: var(--accent-color);
+      color: var(--light-text);
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background-color: #e62e5c;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #777777;
+    }
+  </style>
 </head>
 <body>
-​<header>
-<h1>KELVINBIRO</h1>
-<p>Independent Afrobeat/Afro-fusion Artist & Visual Storyteller</p>
-</header>
-​<div class="container">
-<section>
-<h2>About Me</h2>
-<p>KELVINBIRO (Kelvin Biro) & Chills Art (@sadmind35) is an independent Afrobeat/Afro-fusion artist and visual storyteller based in Owerri, Nigeria. With a sound that blends infectious rhythms with deep lyrical storytelling, Kelvin is carving out a unique space in the music industry.</p>
-</section>
-​<section>
-<h2>Listen</h2>
-<p>Check out the latest releases and official tracks.</p>
-<ul>
-<li><strong>Fine Girl</strong> - Available on all major streaming platforms</li>
-<li><strong>Toxic</strong></li>
-<li><strong>Your Story</strong></li>
-</ul>
-</section>
-​<div class="btn-container">
-<!-- REPLACE THE BELOW WITH YOUR GOOGLE DRIVE LINK -->
-<a href=https://drive.google.com/drive/folders/1sAQvraOuaMvYQ3A3IvZ_l6nHbqNYhSCa class="btn" target="_blank">Access Press Kit Assets (Drive)</a>
-</div>
-​<section>
-<h2>Contact & Socials</h2>
-<p>For bookings, press inquiries, or collaborations:</p>
-<p>Instagram: @sadmind35</p>
-<p>Audiomack: KELVINBIRO</p>
-</section>
-</div>
-​<footer>
-<p>© 2026 KELVINBIRO. All rights reserved.</p>
-</footer>
-​</body>
-  </html>
+  <header>
+    <h1>KELVINBIRO</h1>
+    <p>Independent Afrobeats, R&amp;B &amp; Melodic Emo-Rap Artist &amp; Visual Storyteller</p>
+  </header>
+
+  <main class="container">
+    <section id="bio" class="epk-section">
+      <h2>Biography</h2>
+      <p>
+        <strong>Kelvin Biro</strong> (Vincent Kelvin Sopuruchi) is a Nigerian independent recording artist,
+        songwriter, mobile music producer, and digital content creator (<strong>@sadmind35</strong> / Chills Art).
+        Recording, mixing, and mastering directly from his smartphone, he blends <strong>Afrobeats, R&amp;B,
+        and melodic emo-rap</strong> into raw, emotionally driven records rooted in lived experience.
+      </p>
+      <p>
+        His debut commercially distributed single, <strong>&ldquo;FINE GIRL&rdquo;</strong>, earned over
+        two months of international radio rotation on <strong>Amazing Radio UK</strong> and
+        <strong>Amazing Radio USA</strong>, while fan favorites like <strong>&ldquo;Toxic&rdquo;</strong>,
+        <strong>&ldquo;Your Story&rdquo;</strong>, and <strong>&ldquo;Demon Girl&rdquo;</strong> continue to
+        grow his cross-platform catalog. Beyond music, he runs <strong>Chills Art</strong>&mdash;a visual storytelling
+        and classical art breakdown brand with over <strong>11 million cumulative views</strong>.
+      </p>
+      <p class="epk-links">
+        <strong>Verified &amp; Official:</strong>
+        <a href="https://kelvinbiro.github.io/KELVINBIRO-/" target="_blank" rel="noopener">Official Website</a> &middot;
+        <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener">Linktree / Telegram</a> &middot;
+        <span>Spotify &middot; Apple Music &middot; Boomplay &middot; SoundCloud &middot; Audiomack &middot; LyricFind</span>
+      </p>
+    </section>
+
+    <section id="stats" class="epk-section">
+      <h2>Key Stats &amp; Milestones</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>2+ Months</h3>
+          <p>International radio rotation for &ldquo;FINE GIRL&rdquo; (Amazing Radio UK &amp; USA)</p>
+        </div>
+        <div class="stat-card">
+          <h3>11M+ Views</h3>
+          <p>Cumulative video views across platforms (including an 8M+ view TikTok video)</p>
+        </div>
+        <div class="stat-card">
+          <h3>28,000+</h3>
+          <p>Combined followers (12.5K Snapchat, 8K TikTok, 4.3K X, 1.2K+ YouTube, 1K IG)</p>
+        </div>
+        <div class="stat-card">
+          <h3>10,000+</h3>
+          <p>Plays on Audiomack</p>
+        </div>
+        <div class="stat-card">
+          <h3>580+</h3>
+          <p>Monthly listeners on Spotify</p>
+        </div>
+        <div class="stat-card">
+          <h3>35K / mo</h3>
+          <p>Monthly viewers on Pinterest</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="discography" class="epk-section">
+      <h2>Selected Discography</h2>
+      <ul class="discography-list">
+        <li>
+          <strong>Oremi</strong> <em>(Upcoming Single &ndash; February 2027)</em><br>
+          Next official release &mdash; join the Telegram channel via Linktree for early updates.
+        </li>
+        <li>
+          <strong>FINE GIRL</strong> <em>(Single &ndash; Afrobeats)</em><br>
+          Featured on Amazing Radio UK &amp; USA for 2+ months. Available on Spotify, Apple Music, Boomplay, and SoundCloud.
+        </li>
+        <li>
+          <strong>Toxic</strong> <em>(SoundCloud Highlight)</em><br>
+          Surpassed 2,000+ plays on SoundCloud.
+        </li>
+        <li>
+          <strong>Your Story</strong> <em>(SoundCloud Highlight)</em><br>
+          Crossed 1,000+ plays in under 24 hours on release.
+        </li>
+        <li>
+          <strong>Demon Girl</strong> <em>(Melodic Emo-Rap)</em><br>
+          A raw, introspective track showcasing Kelvin Biro&rsquo;s melodic emo-rap range.
+        </li>
+        <li>
+          <strong>Your Man</strong> <em>(Catalog Track)</em><br>
+          Part of the core Kelvin Biro catalog.
+        </li>
+      </ul>
+    </section>
+
+    <div class="btn-container">
+      <a href="https://drive.google.com/drive/folders/1sAQvraOuaMvYQ3A3IvZ_l6nHbqNYhSCa" class="btn" target="_blank" rel="noopener">Download Press Kit</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Kelvin Biro (KELVINBIRO). All rights reserved.
+  </footer>
+</body>
+</html>
+
