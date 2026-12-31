@@ -3,412 +3,665 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kelvin Biro | Official Website & Portfolio</title>
-  <meta name="description" content="Official website of Kelvin Biro (KELVINBIRO), independent Afrobeats artist and visual storyteller (@sadmind35) with 11M+ views and UK/US radio airplay.">
+  <title>Kelvin Biro | Official Website &amp; Portfolio</title>
+  <meta name="description" content="Official website of Kelvin Biro (KELVINBIRO), independent Afrobeats, R&amp;B, and melodic emo-rap artist and visual storyteller (@sadmind35) with 11M+ views and UK/US radio airplay.">
   <meta name="author" content="Kelvin Biro">
   <meta name="google-site-verification" content="peLEWwF0DXp4bqlYMlhOmpX8xkJufrFTAn0SAAxyLOU" />
 
-  <!-- Social Media Link Preview Cards (WhatsApp, X, Instagram, LinkedIn) -->
+  <!-- Social Link Previews -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kelvin Biro | Official Website & Portfolio">
-  <meta property="og:description" content="Independent Afrobeats artist & visual storyteller (@sadmind35). Stream FINE GIRL, Toxic, Your Story, and Demon Girl.">
+  <meta property="og:title" content="Kelvin Biro | Official Website &amp; Portfolio">
+  <meta property="og:description" content="Independent Afrobeats, R&amp;B &amp; melodic emo-rap artist and visual storyteller (@sadmind35). Upcoming single: Oremi (February 2027).">
   <meta property="og:url" content="https://kelvinbiro.github.io/KELVINBIRO-/">
-  <meta property="og:image" content="https://kelvinbiro.github.io/KELVINBIRO-/Klkelvin.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/jpeg" href="Klkelvin.jpg">
-
-  <!-- Structured Data for Google Search -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "MusicGroup",
-    "name": "Kelvin Biro",
-    "alternateName": ["Vincent Kelvin Sopuruchi", "KELVINBIRO", "@sadmind35", "Chills Art"],
-    "url": "https://kelvinbiro.github.io/KELVINBIRO-/",
-    "image": "https://kelvinbiro.github.io/KELVINBIRO-/Klkelvin.jpg",
-    "email": "klevinbirovincent@gmail.com",
-    "description": "Nigerian independent Afrobeats artist, visual content creator (@sadmind35), and digital storyteller based in Owerri.",
-    "genre": ["Afrobeats", "Afro-fusion", "Afro-R&B"],
-    "sameAs": [
-      "https://on.soundcloud.com/lgTZ41hxLYABxSRrQz",
-      "https://audiomack.com/kelvinbiro",
-      "https://linktr.ee/bifygg",
-      "https://www.instagram.com/kelvinbiro1",
-      "https://x.com/BiroKlevin41579",
-      "https://www.facebook.com/klevinbiro.sopuruchivincent",
-      "https://www.snapchat.com/add/sad-mind35",
-      "https://www.tiktok.com/@sadmind35"
-    ]
-  }
-  </script>
 
   <style>
     :root {
-      --bg-color: #0b0c10;
-      --card-bg: rgba(255, 255, 255, 0.04);
-      --accent-color: #ffffff;
-      --text-color: #e0e0e0;
-      --text-muted: #888888;
-      --border-color: rgba(255, 255, 255, 0.12);
+      --bg: #08080a;
+      --surface: #121216;
+      --surface-hover: #18181f;
+      --border: #262630;
+      --text: #f4f4f6;
+      --muted: #a6a6b3;
+      --accent: #ff3366;
+      --gold: #d4af37;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
-      background-color: var(--bg-color);
-      color: var(--text-color);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       margin: 0;
-      padding: 20px;
+      padding: 0;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Glass Nav */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1.25rem;
+      background: rgba(8, 8, 10, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand-mark {
+      font-weight: 800;
+      letter-spacing: 2px;
+      font-size: 1rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.4rem 0.75rem;
+      border-radius: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-links a.nav-cta {
+      color: var(--text);
+      background: var(--accent);
+    }
+
+    .nav-links a.nav-cta:hover {
+      background: #e62958;
+    }
+
+    /* Hero */
+    header.hero {
+      text-align: center;
+      padding: 4.5rem 1.25rem 3.25rem;
+      background: radial-gradient(circle at 50% 0%, rgba(255, 51, 102, 0.14), transparent 55%), var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    header.hero h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 7vw, 4rem);
+      letter-spacing: 4px;
+      font-weight: 800;
+    }
+
+    header.hero p {
+      max-width: 600px;
+      margin: 0.85rem auto 1.75rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .hero-actions {
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
     }
 
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.4rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.18s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: #e62958;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: #6b6b7d;
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .btn-gold {
+      background: rgba(212, 175, 55, 0.12);
+      color: var(--gold);
+      border-color: rgba(212, 175, 55, 0.45);
+    }
+
+    .btn-gold:hover {
+      background: rgba(212, 175, 55, 0.22);
+    }
+
+    /* Container & Sections */
     .container {
-      max-width: 600px;
-      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 3.5rem;
     }
 
-    .profile-header {
-      margin-top: 28px;
-      margin-bottom: 25px;
-      text-align: left;
+    section {
+      margin-bottom: 3rem;
     }
 
-    .profile-img {
-      width: 115px;
-      height: 115px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 2px solid var(--border-color);
-      background-color: #1a1c29;
-      display: block;
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
     }
 
-    h1 {
-      font-size: 2rem;
-      margin: 15px 0 5px 0;
-      color: var(--accent-color);
+    .section-title {
+      font-size: 1.55rem;
+      margin: 0;
       letter-spacing: 0.5px;
     }
 
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      margin-bottom: 16px;
+    .section-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
     }
 
-    .cta-btn {
-      display: inline-block;
-      background: #ffffff;
-      color: #000000;
-      padding: 10px 20px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 0.9rem;
-      margin-top: 5px;
-      margin-right: 8px;
-    }
-
-    .cta-outline {
-      background: transparent;
-      color: #ffffff;
-      border: 1px solid var(--border-color);
-    }
-
-    /* 3-Stat Proof Strip */
+    /* Stats Strip */
     .stats-strip {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin: 25px 0;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 2.75rem;
     }
 
     .stat-box {
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      border-radius: 10px;
-      padding: 14px 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.1rem;
       text-align: center;
     }
 
     .stat-box strong {
       display: block;
-      font-size: 1.15rem;
-      color: #ffffff;
-      margin-bottom: 2px;
+      font-size: 1.4rem;
+      color: var(--text);
+      margin-bottom: 0.2rem;
     }
 
     .stat-box span {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
+      font-size: 0.82rem;
+      color: var(--muted);
     }
 
-    .section-title {
-      font-size: 1.15rem;
+    /* Oremi Teaser */
+    .oremi-teaser {
+      background: linear-gradient(135deg, #101014 0%, #24101a 100%);
+      border: 1px solid rgba(255, 51, 102, 0.35);
+      border-left: 5px solid var(--accent);
+      border-radius: 10px;
+      padding: 2.25rem 1.5rem;
+      text-align: center;
+    }
+
+    .pulse-badge {
+      display: inline-block;
+      background: rgba(255, 51, 102, 0.16);
+      color: #ff668c;
+      border: 1px solid rgba(255, 51, 102, 0.4);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-top: 38px;
-      margin-bottom: 18px;
-      color: var(--accent-color);
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    .oremi-teaser h2 {
+      font-size: clamp(1.8rem, 4vw, 2.35rem);
+      margin: 0.15rem 0 0.6rem;
+    }
+
+    .oremi-teaser p {
+      max-width: 560px;
+      margin: 0 auto 1.4rem;
+      color: #d6d6de;
+    }
+
+    /* Discography Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
     }
 
     .card {
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      padding: 20px;
-      border-radius: 12px;
-      margin-bottom: 15px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: #3f3f4f;
+      background: var(--surface-hover);
+    }
+
+    .card-tag {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+      display: block;
     }
 
     .card h3 {
-      margin: 0 0 5px 0;
-      font-size: 1.1rem;
-      color: #ffffff;
+      margin: 0 0 0.35rem;
+      font-size: 1.18rem;
     }
 
     .card p {
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      margin: 0 0 12px 0;
-    }
-
-    .social-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 18px;
-    }
-
-    .social-links a {
-      color: var(--text-muted);
-      text-decoration: none;
-      font-size: 0.88rem;
+      margin: 0 0 1.1rem;
+      color: var(--muted);
+      font-size: 0.92rem;
     }
 
     .listen-btn {
+      align-self: flex-start;
       display: inline-block;
-      background: rgba(255, 255, 255, 0.08);
-      color: #fff;
-      padding: 8px 16px;
-      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--border);
       text-decoration: none;
-      font-size: 0.83rem;
-      border: 1px solid var(--border-color);
-      margin-right: 8px;
-      margin-top: 4px;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 0.55rem 1rem;
+      border-radius: 6px;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .listen-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    /* Chills Art Gold Bridge */
+    .art-card {
+      background: linear-gradient(135deg, #121216 0%, #1b1810 100%);
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      border-left: 5px solid var(--gold);
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    .art-card .card-tag {
+      color: var(--gold);
+    }
+
+    /* Pill Links */
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.25rem;
+    }
+
+    .pill {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.38rem 0.8rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .pill:hover {
+      color: var(--text);
+      border-color: #555566;
+    }
+
+    /* Form */
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem;
     }
 
     .form-group {
-      margin-bottom: 15px;
+      margin-bottom: 1rem;
     }
 
     .form-group label {
       display: block;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 5px;
+      margin-bottom: 0.35rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 600;
     }
 
-    .form-group input, .form-group textarea {
-      width: 100%;
-      padding: 10px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-      color: #fff;
-      font-size: 0.9rem;
-      box-sizing: border-box;
-    }
-
+    .form-group input,
     .form-group textarea {
-      resize: vertical;
-      height: 100px;
+      width: 100%;
+      padding: 0.8rem 0.9rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem 1rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      border-top: 1px solid var(--border);
+    }
+
+    footer a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 600px) {
+      .top-nav {
+        flex-direction: column;
+        gap: 0.6rem;
+      }
+      .nav-links {
+        justify-content: center;
+      }
     }
   </style>
 </head>
 <body>
-
-<div class="container">
-
-  <!-- Profile Header -->
-  <div class="profile-header">
-    <img src="Klkelvin.jpg" alt="Kelvin Biro" class="profile-img" onerror="
-      if (this.src.endsWith('Klkelvin.jpg')) { this.src = 'klkelvin.jpg'; }
-      else if (this.src.endsWith('klkelvin.jpg')) { this.src = 'Kelvin.jpg'; }
-      else if (this.src.endsWith('Kelvin.jpg')) { this.src = 'kelvin.jpg'; }
-      else if (this.src.endsWith('kelvin.jpg')) { this.src = 'me.jpg'; }
-      else { this.onerror = null; }
-    ">
-    <h1>Kelvin Biro</h1>
-    <div class="subtitle">Afrobeats Artist • Visual Storyteller (@sadmind35)</div>
-    <a href="#discography" class="cta-btn">Listen Now</a>
-    <a href="epk.html" class="cta-btn cta-outline">Press Kit (EPK)</a>
-  </div>
-
-  <!-- 3-Stat Proof Strip -->
-  <div class="stats-strip">
-    <div class="stat-box">
-      <strong>11M+</strong>
-      <span>Video Views</span>
+  <nav class="top-nav">
+    <a href="#" class="brand-mark">KELVINBIRO</a>
+    <div class="nav-links">
+      <a href="#oremi" class="nav-cta">Oremi</a>
+      <a href="#music">Music</a>
+      <a href="#visuals">Chills Art</a>
+      <a href="epk.html">EPK</a>
+      <a href="#booking-management">Contact</a>
     </div>
-    <div class="stat-box">
-      <strong>UK / US</strong>
-      <span>Radio Airplay</span>
-    </div>
-    <div class="stat-box">
-      <strong>21+</strong>
-      <span>Playlist Adds</span>
-    </div>
-  </div>
+  </nav>
 
-  <!-- About Section -->
-  <section id="about">
-    <h2 class="section-title">About Kelvin Biro</h2>
-    <p style="line-height: 1.6; font-size: 0.95rem; margin-bottom: 14px;">
-      <strong>Kelvin Biro (KELVINBIRO)</strong> is an independent Afrobeats and Afro-fusion artist, visual storyteller, and creator of <strong>Chills Art (@sadmind35)</strong> based in Owerri, Nigeria. Blending raw emotional songwriting with self-engineered production and dark, classical symbolism, his work has reached over 11 million viewers worldwide.
+  <header class="hero">
+    <span class="hero-eyebrow">Official Artist &amp; Creator Hub</span>
+    <h1>KELVINBIRO</h1>
+    <p>
+      Independent Afrobeats, R&amp;B &amp; Melodic Emo-Rap Artist &middot; Visual Storyteller behind <strong>@sadmind35</strong> / Chills Art.
     </p>
-    <p style="line-height: 1.6; font-size: 0.90rem; color: var(--text-muted);">
-      Stream his flagship Afrobeats single <strong>FINE GIRL</strong>—featured on Amazing Radio (UK &amp; US) and Boomplay—alongside his latest releases on SoundCloud and Audiomack.
-    </p>
-
-    <div class="social-links">
-      <a href="https://on.soundcloud.com/lgTZ41hxLYABxSRrQz" target="_blank" rel="noopener noreferrer">SoundCloud</a> •
-      <a href="https://audiomack.com/kelvinbiro" target="_blank" rel="noopener noreferrer">Audiomack</a> •
-      <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer">Linktree</a> •
-      <a href="https://www.instagram.com/kelvinbiro1" target="_blank" rel="noopener noreferrer">Instagram</a> •
-      <a href="https://x.com/BiroKlevin41579" target="_blank" rel="noopener noreferrer">X</a> •
-      <a href="https://tiktok.com/@sadmind35" target="_blank" rel="noopener noreferrer">TikTok</a> •
-      <a href="https://www.snapchat.com/add/sad-mind35" target="_blank" rel="noopener noreferrer">Snapchat</a>
+    <div class="hero-actions">
+      <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Stream &amp; All Links</a>
+      <a href="epk.html" class="btn btn-outline">Open Press Kit (EPK)</a>
     </div>
-  </section>
+  </header>
 
-  <!-- Discography Section -->
-  <section id="discography">
-    <h2 class="section-title">Latest Discography</h2>
-
-    <div class="card">
-      <h3>FINE GIRL</h3>
-      <p>Flagship Single • Afrobeats • 2026</p>
-      <a href="https://open.spotify.com/track/67wk71Av66rYzx5rgRh8uR" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Spotify</a>
-      <a href="https://audiomack.com/kelvinbiro/song/fine-girl" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Audiomack</a>
-    </div>
-
-    <div class="card">
-      <h3>Toxic</h3>
-      <p>Single • 2026</p>
-      <a href="https://on.soundcloud.com/ImoMNNRt1VBlffAdRz" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Stream on SoundCloud</a>
+  <main class="container">
+    <!-- Quick Stats -->
+    <div class="stats-strip">
+      <div class="stat-box">
+        <strong>2+ Mos</strong>
+        <span>UK &amp; US Radio Rotation</span>
+      </div>
+      <div class="stat-box">
+        <strong>11M+</strong>
+        <span>Cumulative Video Views</span>
+      </div>
+      <div class="stat-box">
+        <strong>28K+</strong>
+        <span>Combined Followers</span>
+      </div>
+      <div class="stat-box">
+        <strong>10K+</strong>
+        <span>Audiomack Plays</span>
+      </div>
     </div>
 
-    <div class="card">
-      <h3>Your Story</h3>
-      <p>Single • 2026</p>
-      <a href="https://on.soundcloud.com/5KhZcJ1wVGBRk5GpDP" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Stream on SoundCloud</a>
-    </div>
-
-    <div class="card">
-      <h3>Demon Girl</h3>
-      <p>Single • 2026</p>
-      <a href="https://on.soundcloud.com/dmkUs5GyfiANVmsjam" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Stream on SoundCloud</a>
-    </div>
-
-    <div class="card">
-      <h3>Love Isn't Real</h3>
-      <p>Single • 2026</p>
-      <a href="https://on.soundcloud.com/Oa1llE1o5Fy8JK9nmn" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Stream on SoundCloud</a>
-    </div>
-
-    <div class="card">
-      <h3>Worthy</h3>
-      <p>Single • 2026</p>
-      <a href="https://audiomack.com/kelvinbiro/song/worthy" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Stream on Audiomack</a>
-    </div>
-
-    <div class="card">
-      <h3>Is Your Man</h3>
-      <p>Single • 2026</p>
-      <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Stream Now</a>
-    </div>
-
-    <div class="card">
-      <h3>Drop Down</h3>
-      <p>Single • 2026</p>
-      <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Stream Now</a>
-    </div>
-
-    <div class="card">
-      <h3>Why do i fuvk up</h3>
-      <p>Single • 2026</p>
-      <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">▶ Stream Now</a>
-    </div>
-  </section>
-
-  <!-- Visuals & Symbolism Bridge -->
-  <section id="visuals">
-    <h2 class="section-title">Visuals &amp; Symbolism</h2>
-    <div class="card">
-      <h3>Chills Art (@sadmind35)</h3>
-      <p>Classical Art History &amp; Visual Essays</p>
-      <p style="color: var(--text-color);">Exploring hidden symbolism in classical masterworks—the same visual psychology and dark emotional atmosphere that shapes Kelvin Biro's songwriting and monochrome aesthetic.</p>
-      <a href="https://tiktok.com/@sadmind35" target="_blank" rel="noopener noreferrer" class="cta-btn cta-outline">Watch on TikTok</a>
-    </div>
-  </section>
-<a href="https://audiomack.com/kelvinbiro" target="_blank" rel="noopener noreferrer">
-  Listen on Audiomack
-</a>
-
-  <!-- Booking & Management Form -->
-  <section id="booking-management" style="margin-top: 40px;">
-    <h2 class="section-title">Booking &amp; Management</h2>
-    <div class="card">
-      <form action="https://formspree.io/f/mbgjlndg" method="POST">
-        <div class="form-group">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" required>
-        </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="_replyto" required>
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" required></textarea>
-        </div>
-        <button type="submit" class="cta-btn" style="width: 100%; border: none; cursor: pointer;">Send Message</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- Press & Direct Contact -->
-  <section id="contact" style="margin-top: 40px; margin-bottom: 50px;">
-    <h2 class="section-title">Press &amp; Direct Contact</h2>
-
-    <div class="card">
-      <h3 style="margin-top: 0; font-size: 1.05rem;">Media &amp; Press Kit</h3>
-      <p style="margin-bottom: 10px;">Verified traction, official biography, and downloadable monochrome press assets.</p>
-      <a href="epk.html" class="listen-btn">Open Electronic Press Kit</a>
-    </div>
-
-    <div style="background: var(--card-bg); border: 1px solid var(--border-color); padding: 28px; border-radius: 12px; text-align: center; margin-top: 15px;">
-      <h3 style="margin-top: 0; font-size: 1.15rem;">Get in Touch Directly</h3>
-      <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">
-        Email <strong>klevinbirovincent@gmail.com</strong> or start a direct WhatsApp chat for features, press, and bookings.
+    <!-- Oremi Coming Soon -->
+    <section id="oremi" class="oremi-teaser">
+      <span class="pulse-badge">Coming Soon &middot; February 2027</span>
+      <h2>&ldquo;Oremi&rdquo;</h2>
+      <p>
+        The next official single from Kelvin Biro. Join the Telegram channel via Linktree for early snippets,
+        cover art updates, and release-day links.
       </p>
-      <a href="https://wa.me/2347042520710?text=Hello%20Kelvin,%20I'm%20reaching%20out%20regarding%20a%20booking/inquiry."
-         target="_blank"
-         rel="noopener noreferrer"
-         style="display: inline-block; background: #25D366; color: #ffffff; font-weight: bold; padding: 14px 28px; border-radius: 30px; text-decoration: none; font-size: 1rem;">
-         💬 Chat on WhatsApp
-      </a>
-    </div>
-  </section>
+      <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Join Telegram via Linktree</a>
+    </section>
 
-  <footer style="text-align: center; color: var(--text-muted); font-size: 0.8rem; padding-bottom: 30px;">
-    © 2026 Kelvin Biro • All rights reserved.
+    <!-- Discography -->
+    <section id="music">
+      <div class="section-header">
+        <h2 class="section-title">Discography &amp; Highlights</h2>
+        <span class="section-sub">Afrobeats &middot; R&amp;B &middot; Melodic Emo-Rap</span>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div>
+            <span class="card-tag">Afrobeats Single</span>
+            <h3>FINE GIRL</h3>
+            <p>2+ months of international radio rotation on Amazing Radio UK &amp; USA.</p>
+          </div>
+          <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">Stream Now</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="card-tag">SoundCloud Highlight</span>
+            <h3>Toxic</h3>
+            <p>Surpassed 2,000+ plays on SoundCloud.</p>
+          </div>
+          <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">Stream on SoundCloud</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="card-tag">SoundCloud Highlight</span>
+            <h3>Your Story</h3>
+            <p>Crossed 1,000+ plays in under 24 hours on release.</p>
+          </div>
+          <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">Stream on SoundCloud</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="card-tag">Melodic Emo-Rap</span>
+            <h3>Demon Girl</h3>
+            <p>Raw, introspective melodic emo-rap highlight.</p>
+          </div>
+          <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">Stream on SoundCloud</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="card-tag">Catalog</span>
+            <h3>Love Isn&rsquo;t Real</h3>
+            <p>Core catalog track.</p>
+          </div>
+          <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">Stream on SoundCloud</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="card-tag">Catalog</span>
+            <h3>Worthy</h3>
+            <p>Available on Audiomack.</p>
+          </div>
+          <a href="https://audiomack.com/kelvinbiro" target="_blank" rel="noopener noreferrer" class="listen-btn">Stream on Audiomack</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="card-tag">Catalog</span>
+            <h3>Your Man</h3>
+            <p>Core catalog track.</p>
+          </div>
+          <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">Stream Now</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="card-tag">Catalog</span>
+            <h3>Drop Down</h3>
+            <p>Core catalog track.</p>
+          </div>
+          <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">Stream Now</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="card-tag">Catalog</span>
+            <h3>Why do I fuck up</h3>
+            <p>Core catalog track.</p>
+          </div>
+          <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="listen-btn">Stream Now</a>
+        </div>
+      </div>
+
+      <div class="pill-row">
+        <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer" class="pill">Linktree (All Platforms)</a>
+        <a href="https://audiomack.com/kelvinbiro" target="_blank" rel="noopener noreferrer" class="pill">Audiomack</a>
+        <span class="pill">Spotify</span>
+        <span class="pill">Apple Music</span>
+        <span class="pill">Boomplay</span>
+        <span class="pill">SoundCloud</span>
+        <span class="pill">LyricFind</span>
+      </div>
+    </section>
+
+    <!-- Visuals / Chills Art -->
+    <section id="visuals">
+      <div class="section-header">
+        <h2 class="section-title">Visuals &amp; Symbolism Bridge</h2>
+        <span class="section-sub">Gold Identity &middot; Classical Art</span>
+      </div>
+
+      <div class="art-card">
+        <span class="card-tag">Chills Art (@sadmind35)</span>
+        <h3 style="margin: 0 0 0.45rem; font-size: 1.4rem;">Classical Art History &amp; Visual Essays</h3>
+        <p style="margin: 0 0 1.25rem; color: #d6d2c4;">
+          Exploring hidden symbolism in classical masterworks&mdash;the same visual psychology and dark emotional
+          atmosphere that shapes Kelvin Biro&rsquo;s songwriting and monochrome aesthetic. Over <strong>11M+ cumulative views</strong>
+          (including an <strong>8M+ view TikTok video</strong>) and <strong>35,000 monthly Pinterest viewers</strong>.
+        </p>
+        <div class="hero-actions" style="justify-content: flex-start;">
+          <a href="https://tiktok.com/@sadmind35" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Watch on TikTok</a>
+          <a href="https://audiomack.com/kelvinbiro" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Listen on Audiomack</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Management -->
+    <section id="booking-management">
+      <div class="section-header">
+        <h2 class="section-title">Booking &amp; Management</h2>
+        <span class="section-sub">Press &middot; Features &middot; Inquiries</span>
+      </div>
+
+      <div class="form-card">
+        <form action="https://formspree.io/f/mbdyjldy" method="POST">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name or organization" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about the booking, feature, or press inquiry..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Kelvin Biro (KELVINBIRO). All rights reserved. &middot;
+    <a href="epk.html">EPK</a> &middot;
+    <a href="https://linktr.ee/bifygg" target="_blank" rel="noopener noreferrer">Linktree</a>
   </footer>
-
-</div>
-
 </body>
 </html>
